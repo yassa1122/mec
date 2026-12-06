@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 2: Air & Psychrometrics</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-2">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html" class="active">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 2: Air & Psychrometrics</h1>
+      <p>
+        Thermodynamic properties of moist air, dry-bulb and wet-bulb temperatures, humidity ratio,
+        relative humidity, dew-point temperature, and fundamental air-conditioning processes.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Psychrometrics</strong> studies the thermodynamic properties of moist air (a mixture of dry air
+          and water vapor) and how air conditions change during heating, cooling, humidification, dehumidification,
+          and adiabatic mixing processes.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Key Air Temperatures (DBT, WBT, DPT)</strong>
+            <em>Dry-Bulb Temperature (DBT)</em> is measured by a standard thermometer. <em>Wet-Bulb Temperature (WBT)</em>
+            is measured by a thermometer with a moistened wick exposed to airflow (reflecting evaporative cooling).
+            <em>Dew-Point Temperature (DPT)</em> is the temperature at which moist air becomes saturated when cooled
+            at constant pressure and humidity ratio.
+          </div>
+          <div class="qa-item">
+            <strong>Humidity Ratio (W) & Relative Humidity (RH)</strong>
+            Humidity ratio (<em>W</em>) is the mass of water vapor per unit mass of dry air (kg<sub>v</sub>/kg<sub>da</sub>).
+            Relative humidity (<em>RH</em>) is the ratio of the partial pressure of water vapor to the saturation
+            vapor pressure at the same dry-bulb temperature.
+          </div>
+          <div class="qa-item">
+            <strong>Common Psychrometric Processes</strong>
+            Key processes include sensible heating/cooling (constant <em>W</em>), cooling and dehumidification
+            (cooling below DPT so moisture condenses), humidification, and mixing of two air streams.
+          </div>
+          <div class="qa-item">
+            <strong>Practical HVAC Relevance</strong>
+            Tracking state points on a psychrometric chart ensures thermal comfort and prevents condensation
+            on cold supply ducts and surfaces.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: Define Dew-Point Temperature (DPT) and explain what happens if moist air is cooled below it.</strong>
+            DPT is the saturation temperature at constant humidity ratio; cooling below DPT causes water vapor
+            to condense out of the air stream (dehumidification).
+          </div>
+          <div class="qa-item">
+            <strong>Q2: What remains constant during an ideal sensible heating or cooling process?</strong>
+            During pure sensible heating or cooling without moisture addition or removal, the humidity ratio (<em>W</em>)
+            remains constant while dry-bulb temperature changes.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: Differentiate between Humidity Ratio (W) and Relative Humidity (RH).</strong>
+            Humidity ratio measures the actual mass of vapor per kg of dry air, whereas relative humidity expresses
+            vapor saturation percentage relative to maximum possible vapor at that temperature.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: Why is wet-bulb temperature generally lower than or equal to dry-bulb temperature?</strong>
+            Evaporation of water from the wet wick absorbs latent heat, lowering the wet-bulb reading below DBT
+            unless the air is already 100% saturated (where WBT = DBT = DPT).
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 2 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-1.html" class="btn btn-secondary">← Previous: Lecture 1</a>
+        <a href="lecture-3.html" class="btn">Next: Lecture 3 →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 2: Air & Psychrometrics | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

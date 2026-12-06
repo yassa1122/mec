@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Comprehensive Final Exam</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="exam">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html" class="active">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>MEC451 Comprehensive Final Exam</h1>
+      <p>
+        Cumulative English assessment covering Ventilation & Cooling Loads, Psychrometrics, Heat Transfer &
+        Building Science, Water Supply & Pumps, Solar Water Heating, and Acoustics & Noise Control.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <section class="card">
+        <h2>Comprehensive Exam (12 Questions)</h2>
+        <p>
+          Answer all questions carefully, then click <strong>Submit Final Exam</strong> to view your total score,
+          percentage, and detailed answer explanations.
+        </p>
+
+        <div id="quiz-container"></div>
+
+        <div style="margin-top: 16px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Final Exam</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset Exam</button>
+        </div>
+
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="formulas.html" class="btn btn-secondary">← Previous: Formula Sheet</a>
+        <a href="index.html" class="btn">Return to Course Profile</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Comprehensive Final Exam | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

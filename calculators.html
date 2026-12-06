@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Engineering Calculators</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="calculators">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="calculators.html" class="active">Calculators</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>MEC451 Engineering Calculators</h1>
+      <p>
+        Interactive calculation tools for outdoor air cooling loads, building envelope U-value and heat transfer,
+        water pipe velocity and NPSH cavitation check, and solar water collector useful heat gain.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Calculator 1: Outdoor Air Cooling Loads (Lec 1) -->
+      <section class="card">
+        <h2>1. Outdoor Air Load Calculator (OASH, OALH, OATH)</h2>
+        <p>
+          Computes sensible, latent, and total outdoor air loads in <strong>kW</strong> using
+          $\dot{Q}_{\text{sens}} = \dot{m} \cdot c_p \cdot \Delta T$ and
+          $\dot{Q}_{\text{lat}} = \dot{m} \cdot h_{fg} \cdot \Delta W$.
+        </p>
+
+        <div class="profile-grid">
+          <div class="info-box">
+            <label for="oal-mdot"><strong>Dry Air Mass Flow Rate m&#775; (kg/s)</strong></label>
+            <input type="number" id="oal-mdot" step="any" value="1.5" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="oal-cp"><strong>Specific Heat c<sub>p</sub> (kJ/kg·K)</strong></label>
+            <input type="number" id="oal-cp" step="any" value="1.005" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="oal-dt"><strong>Temperature Difference &Delta;T (K or &deg;C)</strong></label>
+            <input type="number" id="oal-dt" step="any" value="12" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="oal-hfg"><strong>Latent Heat h<sub>fg</sub> (kJ/kg)</strong></label>
+            <input type="number" id="oal-hfg" step="any" value="2501" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="oal-dw"><strong>Humidity Ratio Diff &Delta;W (kg<sub>v</sub>/kg<sub>da</sub>)</strong></label>
+            <input type="number" id="oal-dw" step="any" value="0.006" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <button type="button" class="btn" onclick="calcOutdoorLoad()">Calculate Outdoor Air Load</button>
+        </div>
+        <div id="oal-result" class="score-box" style="display:none; text-align:left;"></div>
+      </section>
+
+      <!-- Calculator 2: Wall Thermal Resistance, U-Value & Heat Loss (Lec 3) -->
+      <section class="card">
+        <h2>2. Composite Wall U-Value & Heat Transfer Calculator</h2>
+        <p>
+          Computes total resistance $R_{\text{total}} = R_i + \frac{L}{k \cdot A} + R_o$, overall coefficient
+          $U = \frac{1}{R_{\text{total}} \cdot A}$ (when $R_i, R_o$ are per unit area, or $U = \frac{1}{R_{\text{total,unit}}}$),
+          and heat transfer rate $Q = U \cdot A \cdot \Delta T$.
+        </p>
+
+        <div class="profile-grid">
+          <div class="info-box">
+            <label for="wall-ri"><strong>Indoor Film Resistance R<sub>i</sub>" (m²·K/W)</strong></label>
+            <input type="number" id="wall-ri" step="any" value="0.13" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="wall-l"><strong>Layer Thickness L (m)</strong></label>
+            <input type="number" id="wall-l" step="any" value="0.05" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="wall-k"><strong>Conductivity k (W/m·K)</strong></label>
+            <input type="number" id="wall-k" step="any" value="0.04" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="wall-ro"><strong>Outdoor Film Resistance R<sub>o</sub>" (m²·K/W)</strong></label>
+            <input type="number" id="wall-ro" step="any" value="0.04" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="wall-area"><strong>Wall Area A (m²)</strong></label>
+            <input type="number" id="wall-area" step="any" value="25" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="wall-dt"><strong>Temperature Difference &Delta;T (K or &deg;C)</strong></label>
+            <input type="number" id="wall-dt" step="any" value="15" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <button type="button" class="btn" onclick="calcWallHeat()">Calculate U-Value & Heat Rate</button>
+        </div>
+        <div id="wall-result" class="score-box" style="display:none; text-align:left;"></div>
+      </section>
+
+      <!-- Calculator 3: Pipe Velocity & Cavitation Check (Lec 4) -->
+      <section class="card">
+        <h2>3. Pipe Velocity & Pump Cavitation (NPSH) Calculator</h2>
+        <p>
+          Computes pipe cross-sectional area $A = \frac{\pi D^2}{4}$, mean velocity $v = \frac{Q}{A}$,
+          and verifies $\text{NPSH}_a &gt; \text{NPSH}_r$.
+        </p>
+
+        <div class="profile-grid">
+          <div class="info-box">
+            <label for="pipe-q"><strong>Volumetric Flow Rate Q (m³/s)</strong></label>
+            <input type="number" id="pipe-q" step="any" value="0.01" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="pipe-d"><strong>Inner Diameter D (m)</strong></label>
+            <input type="number" id="pipe-d" step="any" value="0.08" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="npsh-a"><strong>Available NPSH<sub>a</sub> (m)</strong></label>
+            <input type="number" id="npsh-a" step="any" value="6.5" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="npsh-r"><strong>Required NPSH<sub>r</sub> (m)</strong></label>
+            <input type="number" id="npsh-r" step="any" value="3.2" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <button type="button" class="btn" onclick="calcPipeNpsh()">Calculate Velocity & Check NPSH</button>
+        </div>
+        <div id="pipe-result" class="score-box" style="display:none; text-align:left;"></div>
+      </section>
+
+      <!-- Calculator 4: Solar Collector Useful Heat Gain (Lec 5) -->
+      <section class="card">
+        <h2>4. Solar Collector Useful Heat Gain Calculator</h2>
+        <p>
+          Computes useful solar heat gain $\dot{Q}_u = \eta_c \cdot I \cdot A_c$ in <strong>W</strong> and <strong>kW</strong>.
+        </p>
+
+        <div class="profile-grid">
+          <div class="info-box">
+            <label for="solar-eff"><strong>Collector Efficiency &eta;<sub>c</sub> (0 to 1)</strong></label>
+            <input type="number" id="solar-eff" step="any" value="0.65" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="solar-irr"><strong>Solar Irradiance I (W/m²)</strong></label>
+            <input type="number" id="solar-irr" step="any" value="800" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+          <div class="info-box">
+            <label for="solar-area"><strong>Collector Area A<sub>c</sub> (m²)</strong></label>
+            <input type="number" id="solar-area" step="any" value="4.0" style="width:100%; padding:8px; margin-top:6px; border-radius:6px; border:1px solid #cbd5e1;" />
+          </div>
+        </div>
+
+        <div style="margin-top: 14px;">
+          <button type="button" class="btn" onclick="calcSolarGain()">Calculate Useful Solar Gain</button>
+        </div>
+        <div id="solar-result" class="score-box" style="display:none; text-align:left;"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-6.html" class="btn btn-secondary">← Previous: Lecture 6</a>
+        <a href="summary.html" class="btn">Next: Course Summary →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Engineering Calculators | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

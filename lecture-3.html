@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 3: Heat Transfer & Building Science</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-3">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html" class="active">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 3: Heat Transfer & Building Science</h1>
+      <p>
+        Conduction, convection, and radiation through building envelopes, thermal resistance networks,
+        overall heat transfer coefficient (U-value), thermal insulation, and glazing/moisture control.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Building heat transfer</strong> governs how heat flows between the exterior environment and
+          conditioned indoor spaces through walls, roofs, floors, and windows, directly impacting cooling/heating
+          loads and energy efficiency.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Modes of Heat Transfer</strong>
+            <em>Conduction</em> transfers heat through solid layers (governed by thermal conductivity <em>k</em> and
+            thickness <em>L</em>). <em>Convection</em> occurs between solid surfaces and moving fluids (air/water)
+            via convective heat transfer coefficient (<em>h</em>). <em>Radiation</em> transfers energy via electromagnetic
+            waves without requiring a medium.
+          </div>
+          <div class="qa-item">
+            <strong>Thermal Resistance & Overall U-Value</strong>
+            For a composite wall in series, total thermal resistance is the sum of indoor convection resistance,
+            layer conduction resistances (<em>L / k</em>), and outdoor convection resistance:
+            <em>R<sub>total</sub> = R<sub>i</sub> + Σ(L / k) + R<sub>o</sub></em>, and <em>U = 1 / R<sub>total</sub></em>.
+          </div>
+          <div class="qa-item">
+            <strong>Thermal Insulation & Critical Thickness</strong>
+            Adding insulation increases conductive resistance and reduces heat loss (<em>Q = U · A · ΔT</em>).
+            On cylindrical pipes, insulation can initially increase heat loss if the outer radius is smaller than
+            the critical radius of insulation where convection area grows faster than conduction resistance.
+          </div>
+          <div class="qa-item">
+            <strong>Building Envelope & Glazing Considerations</strong>
+            Properly placed vapor retarders prevent condensation inside walls, while double/low-E glazing reduces
+            conductive and radiative heat transfer through windows.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: How is the overall heat transfer coefficient (U-value) related to total thermal resistance?</strong>
+            The overall U-value is the reciprocal of total thermal resistance (<em>U = 1 / R<sub>total</sub></em>)
+            and is expressed in W/(m²·K).
+          </div>
+          <div class="qa-item">
+            <strong>Q2: What is the effect of increasing wall thickness on conductive thermal resistance?</strong>
+            Conductive resistance of a plane layer is <em>R<sub>cond</sub> = L / (k · A)</em>, so increasing thickness
+            <em>L</em> increases resistance and reduces conductive heat transfer for a given temperature difference.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: Why can adding thin insulation to a small-diameter pipe increase heat loss?</strong>
+            Increasing the outer radius increases the surface area available for convective heat loss; if the outer
+            radius is below the critical insulation radius, the drop in convection resistance outweighs the added
+            conduction resistance.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: Why is moisture/vapor control important in building walls?</strong>
+            If warm moist air migrates into cold wall layers below its dew point, condensation occurs, degrading
+            insulation performance and encouraging mold or structural damage.
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 3 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-2.html" class="btn btn-secondary">← Previous: Lecture 2</a>
+        <a href="lecture-4.html" class="btn">Next: Lecture 4 →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 3: Heat Transfer & Building Science | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

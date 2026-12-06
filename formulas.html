@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Master Formula Sheet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html" class="active">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Master Formula Sheet (MEC451)</h1>
+      <p>
+        Core engineering equations, symbols, and standard SI units organized across ventilation & cooling loads,
+        psychrometrics, building heat transfer, water supply & pumps, solar heating, and acoustics.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <section class="card">
+        <h2>Core Equations & Reference Table</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Topic</th>
+                <th>Formula / Relation</th>
+                <th>Definitions & Standard Units</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Lec 1: Outdoor & Space Loads</strong></td>
+                <td>
+                  OATH = OASH + OALH<br />
+                  Q_sensible = m_dot · c_p · ΔT<br />
+                  Q_latent = m_dot · h_fg · ΔW
+                </td>
+                <td>
+                  OASH / OALH / OATH: outdoor sensible, latent, and total heat (W or kW); m_dot: mass flow rate (kg/s); c_p: specific heat (kJ/kg·K); h_fg: latent heat of vaporization (kJ/kg); ΔW: humidity ratio change (kg_v/kg_da)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Lec 2: Psychrometrics</strong></td>
+                <td>
+                  W = m_v / m_da<br />
+                  RH = (p_v / p_s) × 100%<br />
+                  Saturated air: DBT = WBT = DPT
+                </td>
+                <td>
+                  W: humidity ratio (kg_v/kg_da); RH: relative humidity (%); p_v: partial vapor pressure (Pa or kPa); p_s: saturation vapor pressure at DBT (Pa or kPa)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Lec 3: Heat Transfer & U-Value</strong></td>
+                <td>
+                  R_cond = L / (k · A)<br />
+                  R_conv = 1 / (h · A)<br />
+                  R_total = R_i + ΣR_cond + R_o<br />
+                  U = 1 / R_total , Q = U · A · ΔT
+                </td>
+                <td>
+                  L: layer thickness (m); k: thermal conductivity (W/m·K); h: convective coefficient (W/m²·K); A: heat transfer area (m²); U: overall heat transfer coefficient (W/m²·K); Q: heat rate (W)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Lec 4: Water Supply & Pumps</strong></td>
+                <td>
+                  A = (π · D²) / 4<br />
+                  Q_vol = A · v<br />
+                  Cavitation check: NPSH_a &gt; NPSH_r
+                </td>
+                <td>
+                  A: pipe cross-sectional area (m²); D: internal diameter (m); Q_vol: volumetric flow rate (m³/s); v: mean fluid velocity (m/s); NPSH_a / NPSH_r: available / required net positive suction head (m)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Lec 5: Solar Water Heating</strong></td>
+                <td>
+                  Q_u = η_c · I · A_c<br />
+                  Q_water = m · c_p · (T_out − T_in)
+                </td>
+                <td>
+                  Q_u: useful solar heat gain (W); η_c: collector efficiency; I: solar irradiance (W/m²); A_c: collector area (m²); m: water mass or mass flow rate; c_p: specific heat of water (~4.18 kJ/kg·K)
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Lec 6: Acoustics & Noise Control</strong></td>
+                <td>
+                  L_total = 10 · log10( Σ 10^(L_i / 10) )<br />
+                  Two equal sources: L_total ≈ L_1 + 3 dB
+                </td>
+                <td>
+                  L_i: individual sound pressure level (dB); L_total: combined sound pressure level (dB); α: sound absorption coefficient; TL: sound transmission loss (dB); RT_60: reverberation time (s)
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="summary.html" class="btn btn-secondary">← Previous: Course Summary</a>
+        <a href="exam.html" class="btn">Next: Comprehensive Final Exam →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Master Formula Sheet | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+</body>
+</html>

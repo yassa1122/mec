@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 4: Water Supply & Pumps</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-4">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html" class="active">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 4: Water Supply & Pumps</h1>
+      <p>
+        Building water distribution systems, flow rate and velocity sizing, static and friction head losses,
+        centrifugal pump operation, series/parallel arrangements, and cavitation prevention.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Building water supply systems</strong> deliver potable and service water at adequate pressure and
+          flow rate to all fixtures and equipment across different building elevations while minimizing head loss,
+          noise, and pumping energy.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Flow Rate, Velocity & Pipe Sizing</strong>
+            Volumetric flow rate relates to cross-sectional area and mean velocity via <em>Q = A · v</em>, where
+            <em>A = π · D² / 4</em>. Keeping flow velocity within recommended limits prevents excessive friction
+            head loss, erosion, and water hammer.
+          </div>
+          <div class="qa-item">
+            <strong>System Head & Friction Losses</strong>
+            Total dynamic head (<em>TDH</em>) required by a pump includes static elevation lift, required outlet/fixture
+            pressure head, and major/minor head losses along straight pipes, fittings, and valves.
+          </div>
+          <div class="qa-item">
+            <strong>Pump Curves, Series & Parallel Operation</strong>
+            The operating point occurs where the <em>pump curve</em> intersects the <em>system curve</em>. Pumps in
+            <strong>parallel</strong> increase flow rate at a given head (for flat system curves), while pumps in
+            <strong>series</strong> increase head at a given flow rate (for steep system curves).
+          </div>
+          <div class="qa-item">
+            <strong>Net Positive Suction Head (NPSH) & Cavitation</strong>
+            Cavitation occurs when local liquid pressure drops below vapor pressure, forming vapor bubbles whose
+            collapse damages impellers and creates noise/vibration. Ensuring <em>NPSH<sub>available</sub> &gt; NPSH<sub>required</sub></em>
+            protects the pump.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: How does flow velocity change if pipe diameter is doubled for the same flow rate?</strong>
+            Since area scales with <em>D²</em> (<em>A = πD²/4</em>) and <em>v = Q/A</em>, doubling the diameter
+            increases cross-sectional area fourfold and reduces mean velocity to one-fourth (<em>v / 4</em>).
+          </div>
+          <div class="qa-item">
+            <strong>Q2: When is connecting pumps in parallel preferred over connecting them in series?</strong>
+            Parallel operation is preferred when a higher flow rate is needed at roughly the same head (such as
+            systems with relatively flat head curves), whereas series operation is used to boost head.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: What causes cavitation inside a pump, and how is it prevented in design?</strong>
+            Cavitation is caused by pressure dropping below the liquid's vapor pressure on the suction side; it is
+            prevented by keeping suction lines short/wide, avoiding excessive suction lift, and maintaining
+            <em>NPSH<sub>a</sub> &gt; NPSH<sub>r</sub></em>.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: What determines the actual operating flow rate and head of a pump in a piping system?</strong>
+            The intersection of the pump performance curve (<em>H–Q</em>) and the piping system resistance curve
+            determines the steady-state operating point.
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 4 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-3.html" class="btn btn-secondary">← Previous: Lecture 3</a>
+        <a href="lecture-5.html" class="btn">Next: Lecture 5 →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 4: Water Supply & Pumps | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

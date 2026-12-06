@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 1: Ventilation & Cooling Loads</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-1">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html" class="active">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 1: Ventilation & Cooling Loads</h1>
+      <p>
+        Indoor air quality, ventilation requirements, sensible and latent cooling load components,
+        and outdoor air load calculations in HVAC design.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Ventilation</strong> supplies outdoor air into a conditioned space to dilute indoor pollutants,
+          control odors, and maintain occupant health and comfort. <strong>Cooling loads</strong> represent the rate
+          at which heat must be removed from a space or air stream to maintain desired indoor temperature and humidity.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Sensible Heat vs. Latent Heat</strong>
+            Sensible heat changes dry-bulb temperature without phase change, while latent heat is associated with
+            moisture addition or removal (humidity ratio change).
+          </div>
+          <div class="qa-item">
+            <strong>Outdoor Air Cooling Loads</strong>
+            Outdoor ventilation air brings both sensible heat (<em>OASH</em>) and latent heat (<em>OALH</em>),
+            combining into total outdoor air load (<em>OATH = OASH + OALH</em>).
+          </div>
+          <div class="qa-item">
+            <strong>Space Cooling Loads</strong>
+            Room sensible heat (<em>RSH</em>) comes from solar radiation, conduction through walls/windows, lighting,
+            equipment, and sensible heat from occupants. Room latent heat (<em>RLH</em>) comes mainly from occupants,
+            infiltration/ventilation moisture, and indoor moisture sources.
+          </div>
+          <div class="qa-item">
+            <strong>Installation & Design Considerations</strong>
+            Proper duct sealing, balanced supply/exhaust air, and accurate outdoor design conditions prevent
+            under-sizing, high humidity, and excessive energy consumption.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: Why is outdoor ventilation required even when a space uses recirculated air?</strong>
+            Recirculation alone does not remove carbon dioxide, indoor contaminants, or stale air; fresh outdoor
+            air is required to maintain indoor air quality and occupant health.
+          </div>
+          <div class="qa-item">
+            <strong>Q2: Distinguish between Sensible Heat and Latent Heat in cooling load calculations.</strong>
+            Sensible heat raises or lowers air temperature (affecting dry-bulb temperature), whereas latent heat
+            changes the moisture content (humidity ratio) of the air.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: How is Total Outdoor Air Load (OATH) related to OASH and OALH?</strong>
+            Total outdoor air heat load equals the sum of outdoor air sensible heat and outdoor air latent heat:
+            <em>OATH = OASH + OALH</em>.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: Name three major sources of Room Sensible Heat (RSH) in a building.</strong>
+            Solar heat gain through glazing, heat conduction through opaque walls/roofs, and internal gains from
+            lighting, equipment, and occupants.
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 1 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="index.html" class="btn btn-secondary">Back to Profile</a>
+        <a href="lecture-2.html" class="btn">Next: Lecture 2 →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 1: Ventilation & Cooling Loads | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

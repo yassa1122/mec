@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 5: Solar Water Heating</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-5">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html" class="active">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 5: Solar Water Heating</h1>
+      <p>
+        Solar radiation fundamentals, flat-plate and evacuated-tube collectors, thermosiphon vs. active
+        forced-circulation systems, thermal storage, and system efficiency.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Solar water heating (SWH) systems</strong> capture incident solar irradiance and convert it into
+          thermal energy to preheat or heat domestic and commercial hot water, reducing conventional fuel and
+          electrical energy demand.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Solar Collectors & Useful Heat Gain</strong>
+            <em>Flat-plate collectors</em> have an absorber area roughly equal to the aperture area and work well for
+            moderate temperatures, while <em>evacuated-tube collectors</em> reduce convection heat loss via vacuum
+            insulation. Useful heat gain depends on incident irradiance (<em>I</em>), collector area (<em>A<sub>c</sub></em>),
+            and collector efficiency (<em>η<sub>c</sub></em>).
+          </div>
+          <div class="qa-item">
+            <strong>Thermosiphon vs. Active Circulation</strong>
+            <em>Passive (thermosiphon) systems</em> rely on natural buoyancy driven by density differences between
+            warm and cool water, requiring the storage tank to sit above the collector. <em>Active systems</em> use a
+            circulation pump and differential temperature controller for greater design flexibility.
+          </div>
+          <div class="qa-item">
+            <strong>Thermal Storage & Auxiliary Backup</strong>
+            Because solar availability varies with time of day and weather, an insulated hot-water storage tank stores
+            thermal energy, while a backup heater (electric or boiler) guarantees hot water during low-solar periods.
+          </div>
+          <div class="qa-item">
+            <strong>Orientation, Tilt & Freeze/Overheat Protection</strong>
+            Collectors should face toward the equator (south in the Northern Hemisphere) at an appropriate tilt angle
+            free of shading, with proper freeze and stagnation/overheat protection.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: How does a thermosiphon solar water heater circulate water without a pump?</strong>
+            As water in the collector absorbs solar heat, its temperature rises and its density decreases; the lighter
+            warm water rises to the top tank while cooler, denser water from the bottom of the tank flows down into
+            the collector by natural convection.
+          </div>
+          <div class="qa-item">
+            <strong>Q2: What is the main advantage of evacuated-tube collectors over standard flat-plate collectors?</strong>
+            The vacuum inside each glass tube strongly suppresses conductive and convective heat losses to the ambient
+            air, improving performance in cold or windy conditions and at higher operating temperatures.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: Why is a storage tank and auxiliary backup system necessary in solar water heating?</strong>
+            Solar radiation is intermittent and fluctuates across day/night cycles and seasons, so storage matches
+            supply with demand and auxiliary heating ensures reliability when solar gain is insufficient.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: What site factors affect solar collector performance during installation?</strong>
+            Collector orientation (azimuth), tilt angle, shading from nearby obstacles/trees, pipe insulation, and
+            distance between collector and storage tank.
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 5 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-4.html" class="btn btn-secondary">← Previous: Lecture 4</a>
+        <a href="lecture-6.html" class="btn">Next: Lecture 6 →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 5: Solar Water Heating | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

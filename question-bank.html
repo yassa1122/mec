@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | MCQ Question Bank (127 Questions)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="question-bank">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html">Lec 6</a></li>
+        <li><a href="calculators.html">Calculators</a></li>
+        <li><a href="question-bank.html" class="active">Question Bank</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>MEC451 MCQ Question Bank (Q1–Q127)</h1>
+      <p>
+        Complete 127 multiple-choice questions on Heat Transfer Basics and Building Science
+        (Dr. Islam M. Mesallam — Sphinx University), sorted into Easy (Q1–Q42), Medium (Q43–Q89),
+        and Hard (Q90–Q127) with answers and explanations[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span).
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Filter & Search Controls -->
+      <section class="card">
+        <h2>Filter & Practice Controls</h2>
+        <p style="margin-bottom: 14px;">
+          Filter questions by difficulty level, search keywords, or toggle answers & explanations.
+        </p>
+
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px;">
+          <button type="button" class="btn" onclick="setBankFilter('all')">All (127)</button>
+          <button type="button" class="btn btn-secondary" onclick="setBankFilter('Easy')">Easy: Q1–Q42</button>
+          <button type="button" class="btn btn-secondary" onclick="setBankFilter('Medium')">Medium: Q43–Q89</button>
+          <button type="button" class="btn btn-secondary" onclick="setBankFilter('Hard')">Hard: Q90–Q127</button>
+          <button type="button" class="btn" onclick="toggleAllBankAnswers(true)">Show All Answers</button>
+          <button type="button" class="btn btn-secondary" onclick="toggleAllBankAnswers(false)">Hide All Answers</button>
+        </div>
+
+        <input
+          type="text"
+          id="bank-search"
+          oninput="renderQuestionBank()"
+          placeholder="Search questions by keyword, formula, or topic (e.g., Kelvin, radiation, U-factor, vapor)..."
+          style="width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #cbd5e1; font-size: 0.95rem;"
+        />
+        <div id="bank-count" style="margin-top: 10px; font-weight: 700; color: var(--primary);"></div>
+      </section>
+
+      <!-- Questions Container -->
+      <section id="bank-container"></section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-top: 20px;">
+        <a href="calculators.html" class="btn btn-secondary">← Previous: Calculators</a>
+        <a href="summary.html" class="btn">Next: Course Summary →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — MCQ Question Bank (127 Questions) | Dr. Islam M. Mesallam | Sphinx University
+    </div>
+  </footer>
+
+  <script src="bank.js"></script>
+</body>
+</html>

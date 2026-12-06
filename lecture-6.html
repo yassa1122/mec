@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEC451 | Lecture 6: Acoustics & Noise Control</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="lecture-6">
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="brand-code">MEC451</span>
+        <span class="brand-title">Technical Systems & Installations</span>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="index.html">Profile</a></li>
+        <li><a href="lecture-1.html">Lec 1</a></li>
+        <li><a href="lecture-2.html">Lec 2</a></li>
+        <li><a href="lecture-3.html">Lec 3</a></li>
+        <li><a href="lecture-4.html">Lec 4</a></li>
+        <li><a href="lecture-5.html">Lec 5</a></li>
+        <li><a href="lecture-6.html" class="active">Lec 6</a></li>
+        <li><a href="summary.html">Summary</a></li>
+        <li><a href="formulas.html">Formulas</a></li>
+        <li><a href="exam.html">Final Exam</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="banner">
+    <div class="container">
+      <h1>Lecture 6: Acoustics & Noise Control</h1>
+      <p>
+        Sound pressure level and decibel scale, sound absorption vs. transmission loss, room reverberation,
+        HVAC/mechanical noise control, and active/passive mitigation strategies.
+      </p>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+
+      <!-- Lecture Content -->
+      <section class="card">
+        <h2>1. Lecture Notes & Core Concepts</h2>
+        <p>
+          <strong>Building acoustics and noise control</strong> focus on managing unwanted sound (noise) from
+          mechanical equipment, HVAC systems, plumbing, and external sources while supporting speech clarity
+          and occupant comfort.
+        </p>
+
+        <div class="qa-list" style="margin-top: 16px;">
+          <div class="qa-item">
+            <strong>Sound Pressure Level (SPL) & Decibel Scale</strong>
+            Because human hearing spans a wide range of sound pressures, acoustic levels are expressed logarithmically
+            in decibels (<em>dB</em>). Combining independent incoherent sound sources uses logarithmic addition rather
+            than simple linear arithmetic addition.
+          </div>
+          <div class="qa-item">
+            <strong>Sound Absorption vs. Transmission Loss (TL)</strong>
+            <em>Sound absorption</em> (measured by absorption coefficient <em>α</em>) reduces reflected sound energy
+            inside a room and lowers reverberation. <em>Transmission loss (TL)</em> measures how much sound energy
+            is blocked from passing through a partition, wall, or barrier.
+          </div>
+          <div class="qa-item">
+            <strong>Reverberation Time & Room Acoustics</strong>
+            Reverberation time (<em>RT<sub>60</sub></em>) is the time required for sound level to decay by 60 dB after
+            a source stops; excessive reverberation reduces speech intelligibility, while over-damping can make a space
+            feel dead.
+          </div>
+          <div class="qa-item">
+            <strong>Mechanical & HVAC Noise Mitigation</strong>
+            Control strategies include vibration isolation pads/springs under pumps and fans, flexible connectors,
+            lined/attenuated ducts, moderate air/water velocities, and acoustic enclosures.
+          </div>
+        </div>
+      </section>
+
+      <!-- Expected Questions -->
+      <section class="card">
+        <h2>2. Expected Exam Questions</h2>
+        <div class="qa-list">
+          <div class="qa-item">
+            <strong>Q1: Why are decibel (dB) sound levels added logarithmically rather than linearly?</strong>
+            The decibel scale is logarithmic, so two identical sound sources of equal level increase the combined
+            sound pressure level by approximately +3 dB rather than doubling the dB value.
+          </div>
+          <div class="qa-item">
+            <strong>Q2: What is the difference between sound absorption and sound transmission loss?</strong>
+            Absorption reduces sound reflection within the same space (helping control reverberation and echo),
+            whereas transmission loss reflects/attenuates sound passing through a barrier from one space to another.
+          </div>
+          <div class="qa-item">
+            <strong>Q3: How does high air velocity inside HVAC ducts affect building acoustics?</strong>
+            Excessive duct velocity generates aerodynamic turbulence and regenerate noise (flow noise and whistle
+            at grilles/dampers), requiring proper duct sizing and acoustic lining or silencers.
+          </div>
+          <div class="qa-item">
+            <strong>Q4: Why are vibration isolators installed beneath pumps, chillers, and fans?</strong>
+            They decouple rotating or reciprocating machinery from the building structure, preventing structure-borne
+            vibration and flanking noise from radiating into occupied rooms.
+          </div>
+        </div>
+      </section>
+
+      <!-- Lecture Quiz -->
+      <section class="card">
+        <h2>3. Lecture 6 Interactive Quiz</h2>
+        <p>Select the best answer for each question and click <strong>Submit Quiz</strong> to see your score and explanations.</p>
+        <div id="quiz-container"></div>
+        <div style="margin-top: 14px; display: flex; gap: 10px; flex-wrap: wrap;">
+          <button type="button" class="btn" onclick="gradeCurrentQuiz()">Submit Quiz</button>
+          <button type="button" class="btn btn-secondary" onclick="resetCurrentQuiz()">Reset</button>
+        </div>
+        <div id="quiz-result"></div>
+      </section>
+
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;">
+        <a href="lecture-5.html" class="btn btn-secondary">← Previous: Lecture 5</a>
+        <a href="summary.html" class="btn">Next: Course Summary →</a>
+      </div>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      MEC451 — Lecture 6: Acoustics & Noise Control | Dr. Islam Moslem | Sphinx University
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
